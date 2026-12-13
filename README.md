@@ -6,6 +6,18 @@ Warm charcoal, pewter and a little taupe. My aerynOS desktop on KDE Plasma 6.
 
 ![Floating panel with the thin Peek at Desktop line](screenshots/panel.png)
 
+## Steam (optional)
+
+![Fern Fluent — Steam Library, sidebar and window controls](screenshots/steam.png)
+
+[Download Fern Fluent](FernFluent.zip) — warm charcoal, a vertical sidebar and KDE-style window controls.
+
+1. Install [Millennium](https://docs.steambrew.app/users/getting-started/installation) and exit Steam.
+2. Extract the ZIP into `~/.local/share/Steam/millennium/themes/` on native Linux. You should have `FernFluent/skin.json` directly inside `themes/`.
+3. Start Steam, select **Fern Fluent** in Millennium’s theme settings and reload when prompted. Enable theme scripts for the extra sidebar shortcuts and review meters.
+
+Tested on Steam desktop for Linux. Steam updates can change the layout. To uninstall, switch to the default theme and remove the `FernFluent` folder.
+
 | Dolphin | Plasma colors |
 |---|---|
 | ![Dolphin](screenshots/files.png) | ![Colors](screenshots/colors.png) |
