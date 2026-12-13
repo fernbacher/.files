@@ -4,23 +4,35 @@ Warm charcoal, pewter and a little taupe. My aerynOS desktop on KDE Plasma 6.
 
 ![Fern desktop](screenshots/desktop.jpg)
 
-![Konsole and Fastfetch](screenshots/terminal.png)
+![Floating panel with the thin Peek at Desktop line](screenshots/panel.png)
 
 | Dolphin | Plasma colors |
 |---|---|
 | ![Dolphin](screenshots/files.png) | ![Colors](screenshots/colors.png) |
 
-![Floating panel](screenshots/panel.png)
+![Konsole and Fastfetch](screenshots/terminal.png)
 
 ## Install
 
-Download the ZIP, extract it and open a terminal in the folder. Run as your normal user with Bash and GNU tar.
+Built on aerynOS with KDE Plasma 6. Requires Bash, GNU coreutils, GNU tar and gzip. No sudo.
+
+Choose **Code → Download ZIP**, extract it and open a terminal next to `install.sh`. Close Dolphin before installing its toolbar.
 
 ```bash
-bash install.sh --terminal
+bash install.sh --terminal --dolphin
 ```
 
-Leave off `--terminal` to skip Konsole and Fastfetch. The script installs files in your home directory and backs up matching files. It leaves theme selection to you.
+This installs the desktop themes, icons, Dolphin toolbar, Konsole profile and Fastfetch files for your user. Existing files at those paths are backed up. Your panel layout and shell startup files are yours to configure.
+
+| Other options | Command |
+|---|---|
+| Desktop themes and icons only | `bash install.sh` |
+| Fern icons only | `bash install.sh --icons` |
+| Check the full package without installing | `bash install.sh --terminal --dolphin --check` |
+
+You can use `--terminal` and `--dolphin` independently. To update, run the same command from a fresh download. Restart open apps or sign out and back in if Plasma still shows old icons.
+
+## Apply
 
 In **System Settings → Colors & Themes**, choose:
 
@@ -28,17 +40,25 @@ In **System Settings → Colors & Themes**, choose:
 |---|---|
 | Colors | Aeryn Fern Charcoal |
 | Plasma Style | Aeryn Blossom |
-| Icons | BlossomUI |
+| Icons | Fern (BlossomUI fallback) |
 | GTK application style | AerynBlossom |
 | Cursors | Bibata Blossom Black (skipped unless Bibata Modern Classic is already installed) |
 
-Reopen System Settings if the themes aren't listed. The screenshots use the **BlossomUI Qt 6 application style** and **Klassy** window decorations, installed separately. Breeze also works. The files target Plasma 6; package names and theme menus vary by distro.
+The screenshots use the [BlossomUI Qt 6 application style](https://dev.blossomos.org/blossom/os/desktop-theme) and [Klassy](https://github.com/paulmcauley/klassy) window decorations, installed separately. Breeze also works. Package names and theme menus vary by distro.
+
+## Fern icons
+
+![A selection of Fern folders, applications, file types and toolbar icons](screenshots/icons.png)
+
+Pewter folders, muted app colors and fine toolbar outlines. To install just the icons, open **System Settings → Icons → Install from File** and select `fern-icons.tar.gz`. Choose Fern. It falls back to BlossomUI and Breeze for missing artwork.
+
+To edit the artwork, change `fern-icons.py` and run `python3 fern-icons.py Fern` in a directory without an existing `Fern` folder. Repack with `tar -czf fern-icons.tar.gz Fern`.
 
 ## Desktop
 
-On aerynOS, select `/usr/share/backgrounds/aerynos/MonocrhomeFern.jpg` as the wallpaper. Set a floating bottom panel to **46 px** with adaptive opacity. Right-click the launcher, open its settings and pick `~/.local/share/fern/pewter.png` as the icon.
+For the thin line at the right edge, configure **Peek at Desktop** and choose the `fern-peek` icon from the Fern theme.
 
-For the optional Dolphin toolbar, close Dolphin and save a copy of your existing `~/.local/share/kxmlgui5/dolphin/dolphinui.rc` before copying `extras/dolphinui.rc` there.
+On aerynOS, select `/usr/share/backgrounds/aerynos/MonocrhomeFern.jpg` as the wallpaper. Set a floating bottom panel to **46 px** with adaptive opacity. Right-click the launcher, open its settings and pick `~/.local/share/fern/pewter.png` as the icon.
 
 ## Terminal
 
@@ -47,14 +67,20 @@ Install Konsole and Fastfetch. In Konsole → Settings → Manage Profiles, set 
 For the two-line Bash prompt and automatic Fastfetch, add this line once at the end of `~/.bashrc`:
 
 ```bash
-source "${XDG_CONFIG_HOME:-$HOME/.config}/fern/fern.bash"
+[[ -r ${XDG_CONFIG_HOME:-$HOME/.config}/fern/fern.bash ]] && source "${XDG_CONFIG_HOME:-$HOME/.config}/fern/fern.bash"
 ```
 
 Open a new Konsole window at least 72 columns wide.
 
 ## Undo
 
-Select your previous themes and profile, remove the Bash line and restore any manual panel or Dolphin changes. Run `bash install.sh --undo` once per install, newest first. Backups live in `~/.local/state/fern/` by default.
+Select your previous themes and profile, remove the Bash line and restore any manual panel changes. From the extracted folder run:
+
+```bash
+bash install.sh --undo
+```
+
+Each run undoes one install, newest first. Previous files and removed copies are kept in `~/.local/state/fern/` by default.
 
 ## Credits
 
