@@ -1,0 +1,29 @@
+{
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/fern.txt",
+    "color": {"1": "#c5bfb5", "2": "#998e7c"},
+    "padding": {"left": 2, "right": 4, "top": 1}
+  },
+  "display": {
+    "separator": "",
+    "key": {"width": 9},
+    "color": {"keys": "#b7aa97", "output": "#dedbd5"}
+  },
+  "modules": [
+    "break", "break",
+    {"type":"title","format":"{##e4c899}FERN{#}   ·   {user-name}"},
+    {"type":"custom","format":"{##554f48}───────────────────────────────"},
+    {"type":"os","key":"system","format":"{pretty-name}"},
+    {"type":"kernel","key":"kernel","format":"{release}"},
+    {"type":"de","key":"desktop","format":"{pretty-name}"},
+    "break",
+    {"type":"cpu","key":"cpu","format":"{name}"},
+    {"type":"gpu","key":"gpu","format":"{name}"},
+    {"type":"memory","key":"memory","format":"{used} / {total}"},
+    {"type":"uptime","key":"uptime","format":"{?days}{days}d {?}{hours}h {minutes}m"},
+    "break",
+    {"type":"custom","format":"{##837b71}██ {##c5bfb5}██ {##e4c899}██ {##9fb58f}██ {##93b6b0}██ {##96aec7}██ {##b49abe}██ {##d3867e}██"},
+    "break"
+  ]
+}
