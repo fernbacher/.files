@@ -1,0 +1,12 @@
+{
+  "KPackageStructure": "Plasma/LayoutTemplate",
+  "KPlugin": {
+    "Id": "org.fern.panel",
+    "Name": "Fern Panel",
+    "Description": "Floating launcher, pinned apps, system tray, clock and Peek at Desktop",
+    "License": "GPLv2+",
+    "EnabledByDefault": true
+  },
+  "X-Plasma-ContainmentCategories": ["panel"],
+  "X-Plasma-Shell": "plasmashell"
+}

@@ -1,0 +1,524 @@
+{
+  "name": "Fern Fluent",
+  "version": "2.0.0",
+  "author": "Fern",
+  "description": "Aeryn charcoal \u2022 desktop, library, social, overlay and Steam web",
+  "Patches": [
+    {
+      "MatchRegexString": ".*",
+      "TargetCss": [
+        "client-tones.css",
+        "surfaces.css",
+        "menus.css",
+        "dialogs.css",
+        "social.css",
+        "extras.css",
+        "components.css"
+      ]
+    },
+    {
+      "MatchRegexString": "^Steam$",
+      "TargetCss": [
+        "brand.css",
+        "library.css",
+        "details.css",
+        "rail.css"
+      ],
+      "TargetJs": "rail.js"
+    },
+    {
+      "MatchRegexString": "^SteamBrowser_Find$|^OverlayBrowser_.*|^OverlayTab.*_Find$|^Recordings.*|^GameOverview$|.*SP Overlay:.*|^Steam Big Picture Mode$|^QuickAccess_.*|^MainMenu_.*|^Sign in to Steam$",
+      "TargetCss": [
+        "focus.css"
+      ]
+    },
+    {
+      "MatchRegexString": "^.*(Menu|Supernav)$|^notificationtoasts_.*|^useBrowserViewContextMenu.*",
+      "TargetCss": [
+        "popup.css"
+      ]
+    }
+  ],
+  "Conditions": {
+    "Sidebar View": {
+      "tab": "Navigation",
+      "description": "Sidebar View",
+      "default": "Small sidebar",
+      "values": {
+        "Small sidebar": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/sidebar-view-small-sidebar.css"
+          }
+        },
+        "Full sidebar": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/sidebar-view-full-sidebar.css"
+          }
+        },
+        "No sidebar": {}
+      }
+    },
+    "Store": {
+      "tab": "Navigation",
+      "description": "Store",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/store-off.css"
+          }
+        }
+      }
+    },
+    "Library": {
+      "tab": "Navigation",
+      "description": "Library",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/library-off.css"
+          }
+        }
+      }
+    },
+    "Community": {
+      "tab": "Navigation",
+      "description": "Community",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/community-off.css"
+          }
+        }
+      }
+    },
+    "Collection": {
+      "tab": "Navigation",
+      "description": "Collection",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/collection-off.css"
+          }
+        }
+      }
+    },
+    "Market": {
+      "tab": "Navigation",
+      "description": "Market",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/market-off.css"
+          }
+        }
+      }
+    },
+    "Activity": {
+      "tab": "Navigation",
+      "description": "Activity",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/activity-off.css"
+          }
+        }
+      }
+    },
+    "News": {
+      "tab": "Navigation",
+      "description": "News",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/news-off.css"
+          }
+        }
+      }
+    },
+    "Calendar": {
+      "tab": "Navigation",
+      "description": "Calendar",
+      "default": "On",
+      "values": {
+        "On": {},
+        "Off": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/calendar-off.css"
+          }
+        }
+      }
+    },
+    "Scroll Bar Width": {
+      "tab": "Interface",
+      "description": "Scroll Bar Width",
+      "default": "6px",
+      "values": {
+        "6px": {
+          "TargetCss": {
+            "affects": [
+              ".*"
+            ],
+            "src": "options/scroll-bar-width-6px.css"
+          }
+        },
+        "4px": {
+          "TargetCss": {
+            "affects": [
+              ".*"
+            ],
+            "src": "options/scroll-bar-width-4px.css"
+          }
+        },
+        "2px": {
+          "TargetCss": {
+            "affects": [
+              ".*"
+            ],
+            "src": "options/scroll-bar-width-2px.css"
+          }
+        }
+      }
+    },
+    "Title Bar Auto Hide": {
+      "tab": "Interface",
+      "description": "Title Bar Auto Hide",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/title-bar-auto-hide-hide.css"
+          }
+        }
+      }
+    },
+    "Title Bar Always Show": {
+      "tab": "Interface",
+      "description": "Title Bar Always Show",
+      "default": "Hide",
+      "values": {
+        "Hide": {},
+        "Show": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/title-bar-always-show-show.css"
+          }
+        }
+      }
+    },
+    "Wallet Amount": {
+      "tab": "Interface",
+      "description": "Wallet Amount",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/wallet-amount-hide.css"
+          }
+        }
+      }
+    },
+    "Navigation Arrow": {
+      "tab": "Interface",
+      "description": "Navigation Arrow",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/navigation-arrow-hide.css"
+          }
+        }
+      }
+    },
+    "Window Control Buttons": {
+      "tab": "Interface",
+      "description": "Window Control Buttons",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/window-control-buttons-hide.css"
+          }
+        }
+      }
+    },
+    "Overlay List Position": {
+      "tab": "Interface",
+      "description": "Overlay List Position",
+      "default": "Bottom",
+      "values": {
+        "Bottom": {},
+        "Left": {
+          "TargetCss": {
+            "affects": [
+              ".*"
+            ],
+            "src": "options/overlay-list-position-left.css"
+          }
+        }
+      }
+    },
+    "Library List": {
+      "tab": "Library",
+      "description": "Library List",
+      "default": "Full",
+      "values": {
+        "Full": {},
+        "Compact": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/library-list-compact.css"
+          }
+        },
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/library-list-hide.css"
+          }
+        }
+      }
+    },
+    "Play Button Alignment": {
+      "tab": "Library",
+      "description": "Play Button Alignment",
+      "default": "Center",
+      "values": {
+        "Center": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/play-button-alignment-center.css"
+          }
+        },
+        "Left Spanning": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/play-button-alignment-left-spanning.css"
+          }
+        }
+      }
+    },
+    "What's New": {
+      "tab": "Library",
+      "description": "What's New",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/what-s-new-hide.css"
+          }
+        }
+      }
+    },
+    "Add Shelf": {
+      "tab": "Library",
+      "description": "Add Shelf",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/add-shelf-hide.css"
+          }
+        }
+      }
+    },
+    "Game Header Width": {
+      "tab": "Library",
+      "description": "Game Header Width",
+      "default": "Full",
+      "values": {
+        "Full": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/game-header-width-full.css"
+          }
+        },
+        "Original": {}
+      }
+    },
+    "Play Button Color": {
+      "tab": "Library",
+      "description": "Play Button Color",
+      "default": "Sage",
+      "values": {
+        "Sage": {},
+        "Gold": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/play-button-color-gold.css"
+          }
+        }
+      }
+    },
+    "Game Stats Position": {
+      "tab": "Library",
+      "description": "Game Stats Position",
+      "default": "Bottom Right",
+      "values": {
+        "Bottom Right": {},
+        "Bottom Center": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/game-stats-position-bottom-center.css"
+          }
+        },
+        "Top Right": {
+          "TargetCss": {
+            "affects": [
+              "^Steam$"
+            ],
+            "src": "options/game-stats-position-top-right.css"
+          }
+        }
+      }
+    },
+    "Main Profile Settings": {
+      "tab": "Steam web",
+      "description": "Main Profile Settings",
+      "default": "Default",
+      "values": {
+        "Default": {},
+        "Transparent": {
+          "TargetCss": {
+            "affects": [
+              "https://steamcommunity.com/.*"
+            ],
+            "src": "options/main-profile-settings-transparent.css"
+          }
+        }
+      }
+    },
+    "Store Page Live Broadcast Visibility": {
+      "tab": "Steam web",
+      "description": "Store Page Live Broadcast Visibility",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "https://store.steampowered.com/.*"
+            ],
+            "src": "options/store-page-live-broadcast-visibility-hide.css"
+          }
+        }
+      }
+    },
+    "Steam Page Footer Visibility": {
+      "tab": "Steam web",
+      "description": "Steam Page Footer Visibility",
+      "default": "Show",
+      "values": {
+        "Show": {},
+        "Hide": {
+          "TargetCss": {
+            "affects": [
+              "https://.*steam(powered|community).com/.*"
+            ],
+            "src": "options/steam-page-footer-visibility-hide.css"
+          }
+        }
+      }
+    },
+    "Color Scheme": {
+      "tab": "Interface",
+      "description": "Color Scheme",
+      "default": "Charcoal",
+      "values": {
+        "Charcoal": {},
+        "Deep charcoal": {
+          "TargetCss": {
+            "affects": [
+              ".*"
+            ],
+            "src": "options/color-scheme-deep-charcoal.css"
+          }
+        }
+      }
+    }
+  },
+  "webkitCSS": "pages.css",
+  "webkitJS": "pages.js"
+}

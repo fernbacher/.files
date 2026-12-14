@@ -1,0 +1,10 @@
+{
+  "KPackageStructure": "Plasma/LookAndFeel",
+  "KPlugin": {
+    "Id": "org.fern.desktop",
+    "Name": "Fern",
+    "Description": "Warm charcoal, pewter icons and a quiet aerynOS splash",
+    "License": "GPLv2+",
+    "Version": "1.0"
+  }
+}

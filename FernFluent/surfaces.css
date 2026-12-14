@@ -1,0 +1,74 @@
+/* Aeryn Fern • Steam desktop */
+:root {
+  --ash: #181716; --coal: #23211f; --raised: #2f2b27;
+  --ink: #dedbd5; --pewter: #c5bfb5; --taupe: #a89c89;
+  --selected: #64594b; --sage: #9fb58f; --gold: #e4c899;
+  --SystemAccentColor: #a89c89; --SystemAccentColorLight1: #c5bfb5;
+  --SystemAccentColorLight2: #e4c899; --SystemAccentColorDark1: #64594b;
+}
+.DialogContent, .DialogContent_InnerWidth, .ModalPosition_Content,
+.contextmenu_contextMenu, .contextmenu_ContextMenuPopup, .friendsListContainer,
+.friendListHeaderContainer, .friendsListFooter, .title-area {
+  background: var(--coal) !important; color: var(--ink) !important;
+}
+.DialogHeader, .DialogLabel, .DialogBodyText, .contextMenuItem {
+  color: var(--ink) !important;
+}
+.DialogInput, .DialogTextInputBase, .friendlistListContainer, .chatWindow {
+  background: var(--ash) !important; color: var(--ink) !important;
+}
+button.DialogButton:not(.Primary):not(.Destructive) { background:var(--raised) !important; color:var(--ink) !important }
+button.DialogButton.Primary:not(.Destructive), button.DialogButton:enabled:not(.Destructive):hover,
+.contextMenuItem:hover { background:var(--selected) !important; color:#fffaf0 !important }
+::selection { background:var(--selected); color:white }
+::-webkit-scrollbar-thumb { background-color:var(--selected) !important }
+/* Steam modules */
+.DialogContentTransition, .DialogFooter, .DialogHeader, .DialogDropDown, .DialogListBuilder,
+.DialogTwoColLayout, .DialogMenuPosition, .friendsui-container, .friendsListSectionTitle,
+.chatEntry, .chatRoomListContainer, .ModalDialogPopup .DialogBody, .OverlayBar {
+  background-color:#23211f!important;color:#dedbd5!important;
+}
+.DialogBody .DialogTextInputBase, .chatHistory, .friendlistListContainer, .DialogBody .DialogInput {
+  border-radius:6px!important;background:#181716!important
+}
+.DialogButton,.contextMenuItem,.DialogDropDown {border-radius:6px!important}
+.DialogToggleField_Option.On,.DialogCheckbox.Active {background:#64594b!important}
+._1ENHEsrSLcTRtPQFl1F-wL, ._3mz8wQ6Q44B8P7pzPP4Iyw, ._1rDh5rXSFZJOqCa4UpnI4z, .RGNMWtyj73_-WdhflrmuY, ._3WJCt_OkjPA6npxOtguSt5 { background:var(--ash) !important; color:var(--ink) !important;  }
+._3Z7VQ1IMk4E3HsHvrkLNgo, ._39oUCO1OuizVPwcnnv88no, ._3s0lkohH8wU2do0K1il28Y, ._3Z3ohQ8-1NKnCZkbS6fvy, .UkR3sY319PuaUNuUWks2K { background:var(--coal) !important; color:var(--pewter) !important;  }
+._1_yS5UP7el0aN4vntx3dx, ._3vCzSrrXZzZjVJFZNg9SGu { background:var(--coal) !important; color:var(--pewter) !important;  }
+._3OhUxFVlQYr9W5ThxstR8k, ._1sCy-pm412Smb0wJx0W-4, ._1-TLiuTZBQNz2fvBGj6aq- { color:var(--pewter) !important;  }
+.wi0pDywRgOCxhG7OqQNaA { background:var(--sage) !important;  }
+._19axKcqYRuaJ8vdYKYmtTQ { color:var(--pewter) !important;  }
+._19axKcqYRuaJ8vdYKYmtTQ:hover, ._19axKcqYRuaJ8vdYKYmtTQ._1gqEjB5QsKT_NftD1dEsdZ, ._1gqEjB5QsKT_NftD1dEsdZ { color:var(--gold) !important; text-shadow:none !important }
+._1gqEjB5QsKT_NftD1dEsdZ ._19axKcqYRuaJ8vdYKYmtTQ { color:var(--gold) !important; text-shadow:none !important }
+._2sYIghGVXJr6tsQVvcryy8, ._3cV3O8FnPQqpJO5kIMUlLX { background:var(--raised) !important; color:var(--pewter) !important;  }
+._2mZ8LlvoUiyeEUtIWuTri { color:var(--pewter) !important;  }
+._29uten9Yy8q-n7woDEOXVF { color:var(--taupe) !important;  }
+._1ZS_xta5HMXzR8JgxDH6n7, ._2WgQEFvIzJw_SHNGbjtRFU, ._36r2az6roul_Oej7D4BMI6 { background:var(--coal) !important; color:var(--pewter) !important;  }
+._1ijTaXJJA5YWl_fW2IxcaT { background:var(--coal) !important;  }
+._2SXJM0PeFEi3gbC7V3S5pE { color:var(--pewter) !important;  }
+._3ub8asusiEC9WIdLh7pGDd, ._1iWOJQlrzyvbZvZo_x2KA3, ._1DLmEVjfX3d7Ec8CW7vJnt, ._3xRRJfD2xy95i9NhJxLTp0, ._3BFcmjAaMyP6GTPwc0VyWi, ._2Nq6ov7A1hGcHXVOXNt_OE { background:var(--ash) !important;  }
+._298_NBin_2wV9a3P1Smj5i, ._9sPoVBFyE_vE87mnZJ5aB { background:var(--coal) !important;  }
+.LBFsv5IyCiM-TfNL_bwsn, ._34CqrAnD-hs0Fl08rfvoF5 { background:var(--ash) !important; opacity:0 !important }
+._2gSXCB6PbOlMxslr8hm6dm, ._2AUVZlzQq67qe3yhLZsPPB, ._3Sb2o_mQ30IDRh0C72QUUu { background:var(--ash) !important; color:var(--ink) !important;  }
+._1QOqxv1IVU4TSd_6unnCY0, ._1p4KV0LZCs0tnDlcOahdCN { color:var(--ink) !important;  }
+._3x1HklzyDs4TEjACrRO2tB, ._2TKEazUUS3TlniZfpc8OOe { background:var(--coal) !important;  }
+._3AhYljPF4e4E8LaBt-FoY0, ._2CEKFex6JMsAse2lqMMjUp { background:var(--raised) !important; color:var(--ink) !important;  }
+._20QAC4WMXm8qFE8waUT5oo { background:var(--coal) !important;  }
+._12vo5L1hsNGdao6_ssuirS, ._172OFJhtx4Jt2ydY6-9IUm { background:var(--ash) !important; color:var(--ink) !important;  }
+._2SXJM0PeFEi3gbC7V3S5pE { color:var(--taupe) !important;  }
+._2ws8DONH9fxQjPXEmRpujE ._2SXJM0PeFEi3gbC7V3S5pE, ._2-O4ZG0KrnSrzISHBKctFQ:hover ._2SXJM0PeFEi3gbC7V3S5pE { color:var(--ink) !important;  }
+._2-O4ZG0KrnSrzISHBKctFQ:hover { background:var(--raised) !important;  }
+._2-O4ZG0KrnSrzISHBKctFQ._1UBpAXP408Ez_L_mXhW5Q9, ._1UBpAXP408Ez_L_mXhW5Q9 { background:var(--selected) !important; color:var(--ink) !important;  }
+._10GdoB3tQXXGFToQ3yY_SK ._2SXJM0PeFEi3gbC7V3S5pE { color:var(--sage) !important;  }
+._1LVQp3h_vGOZ8TuDUEge0k ._2SXJM0PeFEi3gbC7V3S5pE { color:var(--gold) !important;  }
+._17iCvVAxnC3dSA3LKShx_t, ._3fp5y6tdU77MdrCQZt_aS9 { background:var(--ash) !important; color:var(--ink) !important;  }
+._3scbHORkYB7utTUGfkMCC_, .pzBMdSbGpu7XfypZMU6PK { background:var(--coal) !important; color:var(--ink) !important;  }
+._5uvIN6jXDXzzck59F-nhv { background:var(--coal) !important; color:var(--ink) !important;  }
+._1bq4x9pa4-9RLY-dXWUZTp, ._1ugNiylO2vKXhirsGocAxa, .Z6wLCsR5it0hjFblgrb6 { background:var(--ash) !important; color:var(--ink) !important;  }
+._373v1eWNyaPKhgnea9FZSt { background:var(--coal) !important;  }
+._3KDkLoCR8OM8xfdQysKn9t, ._3mdnpmV9S9u27eB5JFwFNk { background:var(--coal) !important; color:var(--ink) !important;  }
+.eXF8xL2LUtzeWMbK-FSRz { color:var(--gold) !important;  }
+.PP7LM0Ow1K5qkR8WElLpt, ._14wqdluDeDnnEcg3OSLEmd, ._2EstNjFIIZm_WUSKm5Wt7n { background:var(--coal) !important; color:var(--ink) !important;  }
+._1n7Wloe5jZ6fSuvV18NNWI { color:var(--ink) !important;  }
+._1n7Wloe5jZ6fSuvV18NNWI:hover, ._1n7Wloe5jZ6fSuvV18NNWI._18z-3vkWndCBO5WJgFldRK { background:var(--selected) !important; color:var(--ink) !important;  }

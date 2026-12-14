@@ -1,0 +1,47 @@
+/* Fern dark palette for GTK 4 and libadwaita */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --window-bg-color: #23211f;
+    --window-fg-color: #dedbd5;
+    --headerbar-bg-color: #23211f;
+    --headerbar-backdrop-color: #23211f;
+    --headerbar-fg-color: #dedbd5;
+    --view-bg-color: #181716;
+    --view-fg-color: #dedbd5;
+    --sidebar-bg-color: #1d1b19;
+    --sidebar-backdrop-color: #1d1b19;
+    --sidebar-fg-color: #dedbd5;
+    --card-bg-color: #2f2b27;
+    --dialog-bg-color: #23211f;
+    --popover-bg-color: #2f2b27;
+    --accent-bg-color: #64594b;
+    --accent-fg-color: #fffaf2;
+    --accent-color: #e4c899;
+  }
+  headerbar windowcontrols > button.image-button {
+    background: transparent;
+    min-width: 34px;
+    min-height: 28px;
+    padding: 0;
+    border-radius: 4px;
+  }
+  headerbar windowcontrols > button.image-button > image {
+    background: transparent;
+    color: #dedbd5;
+    opacity: 1;
+    box-shadow: none;
+  }
+  headerbar windowcontrols > button.image-button:hover { background: #413c36; }
+  headerbar windowcontrols > button.image-button.close:hover { background: #994c43; }
+}
+/* Fern controls */
+@media (prefers-color-scheme: dark) {
+headerbar windowcontrols > button.image-button.close > image { opacity: 0; }
+headerbar windowcontrols > button.image-button.close, headerbar windowcontrols > button.image-button.close:hover { background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+PHBhdGggZD0iTTMgM0wxMyAxM00xMyAzTDMgMTMiIHN0cm9rZT0iI2RlZGJkNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjI1Ii8+PC9zdmc+"); background-position: center; background-repeat: no-repeat; background-size: 16px 16px; }
+headerbar windowcontrols > button.image-button.minimize > image { opacity: 0; }
+headerbar windowcontrols > button.image-button.minimize, headerbar windowcontrols > button.image-button.minimize:hover { background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+PHBhdGggZD0iTTIgMTIuNUgxNCIgc3Ryb2tlPSIjZGVkYmQ1IiBmaWxsPSJub25lIiBzdHJva2Utd2lkdGg9IjEuMjUiLz48L3N2Zz4="); background-position: center; background-repeat: no-repeat; background-size: 16px 16px; }
+headerbar windowcontrols > button.image-button.maximize > image { opacity: 0; }
+headerbar windowcontrols > button.image-button.maximize, headerbar windowcontrols > button.image-button.maximize:hover { background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+PHBhdGggZD0iTTIuNSAyLjVIMTMuNVYxMy41SDIuNVoiIHN0cm9rZT0iI2RlZGJkNSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIxLjI1Ii8+PC9zdmc+"); background-position: center; background-repeat: no-repeat; background-size: 16px 16px; }
+.maximized headerbar windowcontrols > button.image-button.maximize > image { opacity: 0; }
+.maximized headerbar windowcontrols > button.image-button.maximize, .maximized headerbar windowcontrols > button.image-button.maximize:hover { background-image: url("data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNiI+PHBhdGggZD0iTTIuNSA1LjVIMTAuNVYxMy41SDIuNVpNNSAzVjIuNUgxMy41VjExSDEzIiBzdHJva2U9IiNkZWRiZDUiIGZpbGw9Im5vbmUiIHN0cm9rZS13aWR0aD0iMS4yNSIvPjwvc3ZnPg=="); background-position: center; background-repeat: no-repeat; background-size: 16px 16px; }
+}

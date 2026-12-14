@@ -1,0 +1,21 @@
+/* GTK 3 fallback for runtimes without the AerynBlossom theme. */
+@define-color theme_bg_color #23211f;
+@define-color theme_fg_color #dedbd5;
+@define-color theme_base_color #181716;
+@define-color theme_text_color #dedbd5;
+@define-color theme_selected_bg_color #64594b;
+@define-color theme_selected_fg_color #fffaf2;
+window.background, headerbar, menubar, toolbar {
+  background-image: none;
+  background-color: @theme_bg_color;
+  color: @theme_fg_color;
+}
+.view, textview text, entry {
+  background-color: @theme_base_color;
+  color: @theme_text_color;
+}
+button.suggested-action:not(:disabled), .view:selected, selection {
+  background-image: none;
+  background-color: @theme_selected_bg_color;
+  color: @theme_selected_fg_color;
+}

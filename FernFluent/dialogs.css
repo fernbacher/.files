@@ -1,0 +1,72 @@
+:is(._1d6VIquCc410kNE7rDAje6,._2kwFFHckg8jvnwJfg9-la8),
+:is(.gNwozyl1BAcDyyhUKvx1Y,._18QCu-7MTzd51UpVbYysDy),
+.DialogBody,
+.DialogContent_InnerWidth,
+.DialogFooter,
+.ModalDialogPopup,
+.DialogDropDownMenu,
+._30wJO3MC4x-I1OWpy1TAeE,
+.DialogMenuPosition {
+  background:var(--coal)!important;color:var(--ink)!important;
+}
+.aFxOaYcllWYkCfVYQJFs0 {
+  background:none!important;
+}
+:is(._3aOHbtFJ8uSR7XH0WFQ8vv,._2rjVTGz8aLvqOdz5v2gq5C),
+:is(._4niDTAfIpKQoRx-CR_3K,._2PPbMrzl8PKBwpkjYs9b0i,.f1ZpMKim1VsBRUgWybNqZ),
+.DialogHeader,
+.DialogSubHeader,
+.DialogBodyText {
+  color:var(--ink)!important;
+}
+:is(._2mL2HfT5AkDXRi1YBnRWKa,._1-vlriAtKYDViAEunue4VO),
+.settings_item,
+.DialogDropDownMenu_Item {
+  border-radius:7px!important;color:var(--pewter)!important;
+}
+:is(._2mL2HfT5AkDXRi1YBnRWKa,._1-vlriAtKYDViAEunue4VO):hover,
+.settings_item:hover,
+.settings_item.selected,
+.DialogDropDownMenu_Item:hover,
+._2oAiZidGyUxL-hfupFDQ2m:hover,
+:is(._2mL2HfT5AkDXRi1YBnRWKa,._1-vlriAtKYDViAEunue4VO).Active {
+  background:var(--selected)!important;color:#fff7e9!important;
+}
+:is(._3f2IOwoVFEcJNNmmRXIMK8,._1rD8X96FdnksZLvRRlEiCR,._25GY_N8agXgSIu3yEaKptq),
+.DialogLabel,
+.DialogTextInputBase:focus {
+  color:var(--pewter)!important;
+}
+._3lj3-GDYOlcoIFB3fFo1ko,
+.DialogListBuilder,
+.DialogDropDown,
+.DialogInput,
+.DialogTextInputBase,
+.DialogTextArea,
+.DialogCheckbox,
+.MillenniumDesktopSidebar_EditorContent {
+  background:var(--ash)!important;color:var(--ink)!important;border-radius:7px!important;
+}
+.DialogCheckbox.Active,
+.DialogToggleField_Option.On,
+.DialogSlider_Fill,
+.Shared_Radio_Group>.Active {
+  background:var(--selected)!important;color:#fff7e9!important;
+}
+.MillenniumDesktopSidebar_EditorHeader,
+[class*=MillenniumDesktopSidebar],
+.DialogButton.Secondary:hover {
+  background:var(--raised)!important;border-radius:8px!important;color:var(--ink)!important;
+}
+.DialogInput:focus-within,
+.DialogDropDown:focus-visible,
+.DialogButton:focus-visible {
+  outline:2px solid var(--gold)!important;outline-offset:-2px!important;
+}
+.title-area-icon:hover,
+.DialogButton:not(:disabled):hover:not(.Destructive) {
+  background:var(--selected)!important;color:#fff7e9!important;
+}
+.title-area-icon.closeButton:hover {
+  background:#874e44!important;
+}

@@ -1,0 +1,68 @@
+.client_chat_frame,
+.chatWindow,
+.friendlistListContainer,
+.friendsListContainer,
+.chatHistory,
+.chatHistoryScroll,
+.chatRoomListContainer,
+.chatRoomGroupList,
+.chatRoomGroupDialog,
+.chatRoomGroupListContainer,
+.ChatRoomGroupDialog_contents,
+.friendsui-container,
+.chatDialogs,
+.chatWindowContent {
+  background:var(--ash)!important;color:var(--ink)!important;
+}
+.chatHeader,
+.chatEntry,
+.chatRoomGroupHeader,
+.chatRoomGroupNavColumn,
+.chatRoomGroupDialog,
+.chatRoomList,
+.chatTab,
+.chatTabs,
+.friendsListFooter,
+.friendListHeaderContainer,
+.friendsListSectionTitle,
+.currentUserContainer,
+.friendListHeader,
+.friendsListSearch,
+.chatEntryControls,
+._2XZq-_f6npaQdAgeRzKIkz,
+._3Ule3rolhZJiBN4yNNtk1s {
+  background:var(--coal)!important;color:var(--ink)!important;
+}
+.chatTextarea,
+.chatEntryActionsGroup,
+._113iuw_HlE_qSgt9cGWCSv,
+.chatEntryArea,
+.chatMessage,
+.chatHistory,
+.friendSearchInput {
+  color:var(--ink)!important;
+}
+.chatEntryArea,
+.chatEntryActionsContainer,
+.chatEntry,
+.friendsListSearchBar,
+.chatRoomVoiceChannel {
+  background:var(--raised)!important;border-radius:8px!important;color:var(--ink)!important;
+}
+.friend:hover,
+.friend.selected,
+.chatTab:hover,
+.chatTab.active,
+.chatRoomListEntry:hover,
+.chatRoomListEntry.Active,
+._2XZq-_f6npaQdAgeRzKIkz:hover,
+._2XZq-_f6npaQdAgeRzKIkz.Yd-DsWkYiFiYwpci--Yk_,
+.RVIs84dAE6wHcjH9tkinc:hover {
+  background:var(--selected)!important;color:#fff7e9!important;
+}
+.chatMessage>a,
+.chatSubmitButton,
+.chatHistoryTimeStamp,
+.chatEntryActionsGroup>button:hover {
+  color:var(--gold)!important;
+}
