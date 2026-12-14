@@ -162,7 +162,7 @@ for names,c,d in [
  ('kmenuedit',gold,'M2 5H15M2 11H9M2 17H5M10 21L11 16 20 7 23 10 14 19Z'),
  ('start-here-kde-plasma',blue,'M10 3L20 12 10 21M4 6h1M3 12h1M5 18h1'),
  ('preferences-desktop-emoticons',gold,'M22 12a10 10 0 1 1-20 0a10 10 0 1 1 20 0M8 9v1M16 9v1M7 14Q12 21 17 14'),
- ('com.nuvio.media.desktop com.nuvio.media',mauve,'M4 20V4L20 20V4'),
+ ('nuvio com-nuvio-app-MainKt com.nuvio.media.desktop com.nuvio.media',mauve,'M4 20V4L20 20V4'),
  ('org.gnome.World.Secrets',teal,'M12 9a5 5 0 1 1-5-5a5 5 0 0 1 5 5ZM11 12L20 21M15 16L18 13M18 19L21 16'),
  ('com.vysp3r.ProtonPlus',blue,'M3 19L10 4 14 12H7M17 12V22M12 17H22'),
  ('com.rustdesk.RustDesk',teal,'M2 4H22V20H2ZM6 12H18M9 9L6 12 9 15M15 9L18 12 15 15'),
