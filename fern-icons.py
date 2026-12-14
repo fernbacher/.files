@@ -144,12 +144,12 @@ for group,items in {
     for names,d in items:
         emit(group,names+' '+' '.join(n+'-symbolic' for n in names.split()),line(d))
 
-for level,waves in [('high','M15 9Q18 12 15 15M17.5 6.5Q23 12 17.5 17.5'),
-                    ('medium','M15 8.5Q19 12 15 15.5'),
-                    ('low','M15 10Q17 12 15 14'),
-                    ('muted','M15 10L20 15M20 10L15 15')]:
+for level,waves in [('high','M14 9.5a3.6 3.6 0 0 1 0 5M16.4 7.3a6.7 6.7 0 0 1 0 9.4'),
+                    ('medium','M14 8.5a5 5 0 0 1 0 7'),
+                    ('low','M14 10a3 3 0 0 1 0 4'),
+                    ('muted','M14 10l4 4m0-4-4 4')]:
     name='audio-volume-'+level
-    emit('Status',name+' '+name+'-symbolic',line('M4 9H7L12 5V19L7 15H4Z'+waves,'#dedbd5',1.25))
+    emit('Status',name+' '+name+'-symbolic',line('M5 9.5H7.5L11 6.5V17.5L7.5 14.5H5Z'+waves,'#dedbd5',1.05))
 
 def badge(c,art):
     return f'<rect x="2" y="2" width="20" height="20" rx="5.6" fill="{c}"/>'+art
@@ -255,7 +255,7 @@ for names,d in [
  ('dialog-ok object-select','M3 12L9 18 21 5'),('view-fullscreen','M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15')]:
     emit('Actions',names+' '+' '.join(n+'-symbolic' for n in names.split()),line(d))
 emit('Status','emblem-music-symbolic',line(music))
-emit('Status','network-wired-symbolic',line(screen))
+emit('Status','network-wired-symbolic',line('M19 12a7 7 0 1 1-14 0a7 7 0 1 1 14 0M5 12H19M12 5C8 8 8 16 12 19C16 16 16 8 12 5Z','#dedbd5',1.05))
 emit('Status','network-wireless-symbolic',line('M2 8Q12 0 22 8M5 12Q12 6 19 12M8 16Q12 12 16 16M12 20v.1'))
 emit('Actions','fern-peek','<rect x="17" y="1" width="1" height="22" fill="#c5bfb5" opacity=".8"/>')
 index='[Icon Theme]\nName=Fern\nComment=Pewter, Autumn and Etched\nFollowsColorScheme=true\nInherits=BlossomUI,breeze,hicolor\nDirectories='+','.join(contexts)+'\n'
