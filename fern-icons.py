@@ -87,6 +87,10 @@ emit('Applications','discord com.discord.libdiscord com.discordapp.Discord disco
      tile(mauve,'M12 12h0')+fill('M7 8L10 7 10.5 8H13.5L14 7 17 8Q19 11 19 15L16 17 15 15.5 16 14Q12 16 8 14L9 15.5 8 17 5 15Q5 11 7 8',ink)+dot(9.6,12,1.1,mauve)+dot(14.4,12,1.1,mauve))
 emit('Applications','steam Steam com.valvesoftware.Steam',dot(12,12,10,blue)+ring(15.5,8.5,3.5)+dot(15.5,8.5,1.65,ink)+ring(8.5,15.5,2.4)+line('M2.6 12.8L8.5 15.5M8.5 13L12 8M11 16L16 12',ink,1.65))
 emit('Applications','helium net.imput.helium',dot(12,12,10,'#9bacca')+''.join(f'<ellipse cx="12" cy="12" rx="7" ry="2.6" transform="rotate({a} 12 12)" stroke="{ink}" stroke-width="1.25" fill="none"/>' for a in (0,60,120)))
+emit('Applications','firefox org.mozilla.firefox firefox-esr',
+     dot(12,12,10,'#dc9c6e')+
+     fill('M5 6L9 8Q11 7 14 8L12 10L14 11L11 12Q8 15 13 16Q19 15 16 10L15 6Q21 10 19 15C16 22 5 20 5 13L6 10Z',ink)+
+     dot(9,10,.75,gold))
 for names,c,d in [
  ('mpv io.mpv.Mpv dragon',mauve,play),('org.kde.gwenview gwenview',teal,photo),
  ('org.kde.kate kate kwrite org.kde.kwrite accessories-text-editor',blue,doc),
